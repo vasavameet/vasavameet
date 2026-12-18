@@ -85,6 +85,11 @@ Welcome to my GitHub profile! I'm **Meetkumar Vasava**, a Third-Year BCA student
 </div>
 
 ---
+<h2 align="center">🐍 My Contribution Journey</h2>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/vasavameet/vasavameet/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
+</div>
 
 ## 🎓 Education
 

@@ -1,4 +1,8 @@
+<div align="center">
+  <img src="github-banner.png" width="100%" alt="Meet Vasava GitHub Banner">
+</div>
 
+<br/>
 <div align="center">
 
 # 👋 Hi, I'm Meetkumar Vasava

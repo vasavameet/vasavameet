@@ -82,18 +82,37 @@ Welcome to my GitHub profile! I'm **Meetkumar Vasava**, a Third-Year BCA student
 
 ---
 
-## 🚀 My Projects
 
-| Project | Description |
+---
+
+## 🚀 CYBERPUNK PROJECT SHOWCASE
+
+<div align="center">
+
+<a href="https://vasavameet.github.io/flowers-info/">
+  <img src="https://img.shields.io/badge/🌸_FLOWERS_INFO-FF00FF?style=for-the-badge" />
+</a>
+
+<a href="https://github.com/vasavameet">
+  <img src="https://img.shields.io/badge/🧪_AI_INNOVATION_LAB-00F7FF?style=for-the-badge" />
+</a>
+
+</div>
+
+| PROJECT | DESCRIPTION |
 |---|---|
-| 🧪 AI Innovation Lab | AI and data analytics dashboard |
-| 🚀 LaunchPilot | AI-powered startup builder concept |
-| 🎙️ Mika Voice Assistant | AI voice assistant project |
-| 🎟️ Event Booking | Interactive event booking website |
-| 🎨 Pixel Studios | Creative web design project |
+| 🧪 AI Innovation Lab | AI and Data Analytics Dashboard |
+| 🚀 LaunchPilot | AI-Powered Startup Builder Concept |
+| 🎙️ Mika Voice Assistant | AI Voice Assistant Project |
+| 🎟️ Event Booking | Interactive Event Booking Website |
+| 🎨 Pixel Studios | Creative Web Design Project |
 | 🌸 Flowers Info | [Explore Flower Information](https://vasavameet.github.io/flowers-info/) |
 
-*Explore my repositories to learn more about my work.*
+<p align="center">
+  <i>⚡ Turning ideas into digital experiences.</i>
+</p>
+
+---
 
 ---
 

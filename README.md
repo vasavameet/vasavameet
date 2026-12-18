@@ -1,6 +1,29 @@
-# 👋 Hi, I'm Meet Vasava
 
-### 💻 BCA Student | Aspiring Developer | Tech Enthusiast
+<div align="center">
+
+# 👋 Hi, I'm Meetkumar Vasava
+
+### 💻 BCA Student | Aspiring Developer | AI Enthusiast
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Web+Development+Enthusiast;Exploring+Artificial+Intelligence;Learning+%26+Building+Every+Day" />
+
+<br/>
+
+<a href="https://vasavameet.github.io/">
+<img src="https://img.shields.io/badge/MY%20PORTFOLIO-D4AF37?style=for-the-badge&logo=googlechrome&logoColor=black" />
+</a>
+<a href="https://github.com/vasavameet">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/meet-vasava-407815446/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
 
 Welcome to my GitHub profile! I'm **Meetkumar Vasava**, a Third-Year BCA student passionate about programming, web development, Artificial Intelligence, and technology.
 
@@ -14,25 +37,48 @@ Welcome to my GitHub profile! I'm **Meetkumar Vasava**, a Third-Year BCA student
 
 ## 🛠️ Technical Skills
 
-**Programming Languages & Technologies**
+### Programming Languages & Technologies
 
-`C` `C++` `Python` `Java` `HTML` `CSS` `JavaScript` `React.js`
+<p align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js,react&theme=dark" />
+</p>
 
-**Other Skills**
+### Other Skills
 
-- Digital Marketing
-- Web Designing
-- Editing
+<p align="center">
+<img src="https://img.shields.io/badge/Digital%20Marketing-D4AF37?style=flat-square&logo=google&logoColor=black" />
+<img src="https://img.shields.io/badge/Web%20Designing-D4AF37?style=flat-square&logo=figma&logoColor=black" />
+<img src="https://img.shields.io/badge/Editing-D4AF37?style=flat-square&logo=adobe&logoColor=black" />
+</p>
 
 ---
 
 ## 🚀 My Projects
 
-1. **AI Innovation Lab Dashboard**
-2. **LaunchPilot**
-3. **Mika Voice Assistant**
-4. **Event Booking**
-5. **Pixel Studios**
+| Project | Description |
+|---|---|
+| 🧪 AI Innovation Lab | AI and data analytics dashboard |
+| 🚀 LaunchPilot | AI-powered startup builder concept |
+| 🎙️ Mika Voice Assistant | AI voice assistant project |
+| 🎟️ Event Booking | Interactive event booking website |
+| 🎨 Pixel Studios | Creative web design project |
+| 🌸 Flowers Info | [Explore Flower Information](https://vasavameet.github.io/flowers-info/) |
+
+*Explore my repositories to learn more about my work.*
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=vasavameet&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D4AF37&icon_color=D4AF37&text_color=FFFFFF" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vasavameet&layout=compact&hide_border=true&bg_color=0D1117&title_color=D4AF37&text_color=FFFFFF" />
+
+<img width="95%" src="https://streak-stats.demolab.com?user=vasavameet&theme=dark&hide_border=true&background=0D1117&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37" />
+
+</div>
 
 ---
 
@@ -65,9 +111,22 @@ Third Year – 6th Semester
 
 ## 📫 Connect With Me
 
-- **GitHub:** [@vasavameet](https://github.com/vasavameet)
-- **Portfolio:** [vasavameet.github.io](https://vasavameet.github.io)
+<div align="center">
 
----
+<a href="https://github.com/vasavameet">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.instagram.com/mi22uuu/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/meet-vasava-407815446/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+<br/><br/>
+
+### ⭐ Keep Learning. Keep Building. Keep Growing.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:D4AF37,100:000000&height=100&section=footer" />
+
+</div>

@@ -101,6 +101,11 @@ Welcome to my GitHub profile! I'm **Meetkumar Vasava**, a Third-Year BCA student
 <div align="center">
   <img src="https://raw.githubusercontent.com/vasavameet/vasavameet/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
 </div>
+<h2 align="center">📊 GitHub Contribution Activity</h2>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vasavameet&bg_color=080b12&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
+</div>
 
 ## 🎓 Education
 

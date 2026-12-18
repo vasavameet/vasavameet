@@ -7,6 +7,9 @@
 <div align="center">
 
 # 👋 Hi, I'm Meetkumar Vasava
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=vasavameet&label=PROFILE%20VIEWS&color=D4AF37&style=for-the-badge" alt="Profile Views"/>
+</div>
 
 ### 💻 BCA Student | Aspiring Developer | AI Enthusiast
 

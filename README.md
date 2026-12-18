@@ -83,6 +83,7 @@ Welcome to my GitHub profile! I'm **Meetkumar Vasava**, a Third-Year BCA student
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -97,11 +98,12 @@ Welcome to my GitHub profile! I'm **Meetkumar Vasava**, a Third-Year BCA student
 
 ---
 
-<h2 align="center">📊 GitHub Contribution Activity</h2>
+<h2 align="center">🐍 My GitHub Contribution Journey</h2>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vasavameet&theme=github-compact&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
+  <img src="https://raw.githubusercontent.com/vasavameet/vasavameet/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
 </div>
+
 ## 🎓 Education
 
 **Bachelor of Computer Applications (BCA)**  

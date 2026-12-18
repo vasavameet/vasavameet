@@ -47,10 +47,17 @@ Welcome to my GitHub profile! I'm **Meetkumar Vasava**, a Third-Year BCA student
 
 ### Programming Languages & Technologies
 
+<h2 align="center">⚡ Tech Stack & Skills</h2>
+
 <p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js,react&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js,react,firebase,git,github,vscode&theme=dark" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Digital%20Marketing-Learning-D4AF37?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Web%20Designing-Creative-D4AF37?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Video%20Editing-Creative-D4AF37?style=for-the-badge&logo=adobeaftereffects&logoColor=white" />
+</p>
 ### Other Skills
 
 <p align="center">

@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="github-banner.png" width="100%" alt="Meet Vasava GitHub Banner">
+  <img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/github-banner.png" width="100%" alt="Meet Vasava GitHub Banner">
 </div>
+<br>
 
 <br/>
 <div align="center">

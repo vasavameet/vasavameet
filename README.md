@@ -117,25 +117,32 @@ Welcome to my GitHub profile! I'm **Meetkumar Vasava**, a Third-Year BCA student
 ---
 
 
-## 📊 GitHub Statistics
+
+---
+
+## 📊 CYBERPUNK GITHUB STATISTICS
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=vasavameet&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D4AF37&icon_color=D4AF37&text_color=FFFFFF" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=vasavameet&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=FF00FF&text_color=FFFFFF" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vasavameet&layout=compact&hide_border=true&bg_color=0D1117&title_color=D4AF37&text_color=FFFFFF" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vasavameet&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF00FF&text_color=FFFFFF" />
 
-<img width="95%" src="https://streak-stats.demolab.com?user=vasavameet&theme=dark&hide_border=true&background=0D1117&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37" />
+<br/><br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=vasavameet&theme=dark&hide_border=true&background=0D1117&ring=00F7FF&fire=FF00FF&currStreakLabel=00F7FF" />
 
 </div>
 
 ---
 
-<h2 align="center">🐍 My GitHub Contribution Journey</h2>
+<h2 align="center">🐍 MY CONTRIBUTION JOURNEY</h2>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/vasavameet/vasavameet/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
 </div>
+
+---
 
 ## 🎓 Education
 

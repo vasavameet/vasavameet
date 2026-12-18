@@ -59,28 +59,26 @@ Welcome to my GitHub profile! I'm **Meetkumar Vasava**, a Third-Year BCA student
 
 ---
 
-## 🛠️ Technical Skills
 
-### Programming Languages & Technologies
+---
 
-<h2 align="center">⚡ Tech Stack & Skills</h2>
+## ⚡ TECH ARSENAL
+
+<h3 align="center">💻 PROGRAMMING & DEVELOPMENT</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js,react,firebase,git,github,vscode&theme=dark" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Digital%20Marketing-Learning-D4AF37?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Web%20Designing-Creative-D4AF37?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Video%20Editing-Creative-D4AF37?style=for-the-badge&logo=adobeaftereffects&logoColor=white" />
-</p>
-### Other Skills
+<h3 align="center">🌐 CREATIVE & DIGITAL SKILLS</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Digital%20Marketing-D4AF37?style=flat-square&logo=google&logoColor=black" />
-<img src="https://img.shields.io/badge/Web%20Designing-D4AF37?style=flat-square&logo=figma&logoColor=black" />
-<img src="https://img.shields.io/badge/Editing-D4AF37?style=flat-square&logo=adobe&logoColor=black" />
+  <img src="https://img.shields.io/badge/DIGITAL%20MARKETING-FF00FF?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/WEB%20DESIGNING-00F7FF?style=for-the-badge&logo=figma&logoColor=black" />
+  <img src="https://img.shields.io/badge/VIDEO%20EDITING-8A2BE2?style=for-the-badge&logo=adobe&logoColor=white" />
 </p>
+
+---
 
 ---
 

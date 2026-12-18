@@ -189,6 +189,17 @@ Third Year – 6th Semester
 
 ### ⭐ Keep Learning. Keep Building. Keep Growing.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:D4AF37,100:000000&height=100&section=footer" />
+
+<div align="center">
+
+<h3>⚡ SYSTEM STATUS: ALWAYS LEARNING</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=KEEP+CODING;KEEP+INNOVATING;BUILD+THE+FUTURE" alt="Footer Animation"/>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:8A2BE2,100:00F7FF&height=120&section=footer" width="100%"/>
+
+</div>
 
 </div>

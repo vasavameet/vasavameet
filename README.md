@@ -1,10 +1,8 @@
 <h2 align="center">🐍 My GitHub Contribution Journey</h2>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vasavameet/vasavameet/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=650&height=60&lines=Hi%2C+I'm+Meetkumar+Vasava;BCA+Student+%7C+Web+Developer;AI+%26+Technology+Enthusiast;Digital+Marketing+Learner;Building+Creative+Projects" alt="Typing Animation"/>
 </div>
-<br/>
-<div align="center">
 
 # 👋 Hi, I'm Meetkumar Vasava
 <div align="center">

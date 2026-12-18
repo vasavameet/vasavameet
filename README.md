@@ -1,7 +1,8 @@
+<h2 align="center">🐍 My GitHub Contribution Journey</h2>
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/Golden%20GitHub%20Developer%20Profile%20Banner.png" width="100%" alt="Meet Vasava Banner">
+  <img src="https://raw.githubusercontent.com/vasavameet/vasavameet/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
 </div>
-<br>
 <br/>
 <div align="center">
 

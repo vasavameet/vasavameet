@@ -1,15 +1,33 @@
-<h2 align="center">🐍 My GitHub Contribution Journey</h2>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=650&height=60&lines=Hi%2C+I'm+Meetkumar+Vasava;BCA+Student+%7C+Web+Developer;AI+%26+Technology+Enthusiast;Digital+Marketing+Learner;Building+Creative+Projects" alt="Typing Animation"/>
+
+<h1>👋 Hi, I'm Meetkumar Vasava</h1>
+
+<h3>⚡ BCA Student | Web Developer | AI Enthusiast</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=900&color=00F7FF&center=true&vCenter=true&width=650&height=55&lines=INITIALIZING+DEVELOPER+PROFILE...;WEB+DEVELOPMENT+ENTHUSIAST;EXPLORING+ARTIFICIAL+INTELLIGENCE;BUILDING+THE+FUTURE+WITH+CODE" alt="Cyberpunk Typing Animation"/>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=vasavameet&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge" alt="Profile Views"/>
+
+<br/><br/>
+
+<a href="https://vasavameet.github.io/">
+<img src="https://img.shields.io/badge/PORTFOLIO-FF00FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<a href="https://github.com/vasavameet">
+<img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=00F7FF"/>
+</a>
+
+<a href="https://www.linkedin.com/in/meet-vasava-407815446/">
+<img src="https://img.shields.io/badge/LINKEDIN-00F7FF?style=for-the-badge&logo=linkedin&logoColor=black"/>
+</a>
+
 </div>
 
-# 👋 Hi, I'm Meetkumar Vasava
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=vasavameet&label=PROFILE%20VIEWS&color=D4AF37&style=for-the-badge" alt="Profile Views"/>
-</div>
-
-### 💻 BCA Student | Aspiring Developer | AI Enthusiast
+---
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Web+Development+Enthusiast;Exploring+Artificial+Intelligence;Learning+%26+Building+Every+Day" />
 

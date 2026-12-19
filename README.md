@@ -32,39 +32,59 @@
 ---
 
 
-<h2 align="center">👨‍💻 ABOUT ME — THE DEVELOPER BEHIND THE CODE</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/IDENTITY-MEET%20VASAVA-00F7FF?style=for-the-badge&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-FF00FF?style=for-the-badge&labelColor=0D1117"/>
+<h1>◤ THE DEVELOPER ◢</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=650&lines=MEETKUMAR+VASAVA;WEB+DEVELOPER;AI+%26+TECH+ENTHUSIAST;CREATIVE+PROBLEM+SOLVER" />
+
+<img src="https://img.shields.io/badge/PROFILE-ONLINE-00F7FF?style=for-the-badge&logo=probot&logoColor=black&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/MODE-LEARNING-FF00FF?style=for-the-badge&labelColor=0D1117"/>
 
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
-### ⚡ WHO AM I?
+<h2>⚡ IDENTITY</h2>
 
-I'm **Meetkumar Vasava**, a BCA student passionate about technology, creativity and innovation.
+**Meetkumar Vasava**
+
+A technology enthusiast and BCA student who loves exploring the digital world, building creative projects and learning modern technologies.
+
+<h3>◈ CURRENT STATUS</h3>
 
 - 🎓 BCA — Third Year, 6th Semester
 - 💻 Web & Software Development
 - 🤖 Artificial Intelligence & Machine Learning
-- 🔐 Cybersecurity Explorer
-- 🌐 E-Commerce Enthusiast
+- 🔐 Cybersecurity & E-Commerce
+- 🚀 Building creative digital experiences
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
-### 🚀 MY MISSION
+<h2>⌨️ DEVELOPER TERMINAL</h2>
 
-- 🧠 Learn new technologies.
-- 🛠️ Build practical digital projects.
-- 💡 Turn creative ideas into reality.
-- 🌍 Explore modern web technologies.
-- 📈 Improve my development skills every day.
+```text
+meet@vasava:~$ whoami
+
+> Creative Thinker
+> Web Developer
+> AI Explorer
+
+meet@vasava:~$ mission
+
+> Learn
+> Build
+> Innovate
+> Repeat
+
+meet@vasava:~$ status
+
+[ ONLINE ]
+```
 
 </td>
 </tr>
@@ -72,13 +92,20 @@ I'm **Meetkumar Vasava**, a BCA student passionate about technology, creativity 
 
 <div align="center">
 
-### 🔮 DEVELOPER MINDSET
+<h2>◈ MY CORE PHILOSOPHY</h2>
 
-<img src="https://img.shields.io/badge/THINK-CREATIVELY-00F7FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BUILD-INTELLIGENTLY-9D00FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NEVER-STOP%20LEARNING-FF00FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/01-THINK%20BEYOND%20LIMITS-00F7FF?style=for-the-badge&labelColor=0D1117"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/02-TURN%20IDEAS%20INTO%20REALITY-9D00FF?style=for-the-badge&labelColor=0D1117"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/03-NEVER%20STOP%20EVOLVING-FF00FF?style=for-the-badge&labelColor=0D1117"/>
+
+<br/>
+
+### `> THE FUTURE IS BUILT, NOT WAITED FOR.`
 
 </div>
+
 
 
 ---

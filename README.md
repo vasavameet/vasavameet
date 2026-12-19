@@ -239,6 +239,57 @@ Explore flower galleries and individual pages with useful flower information.
 
 ---
 
+---
+
+<h1 align="center">⭐ FEATURED PROJECTS</h1>
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+<img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/ai-innovation-lab.png" width="100%"/>
+
+### 🧪 AI Innovation Lab
+
+AI & Data Analytics Dashboard
+
+<img src="https://img.shields.io/badge/PYTHON-00F7FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/STREAMLIT-9D00FF?style=flat-square"/>
+
+</td>
+
+<td width="33%" align="center">
+
+<img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/event-booking.png" width="100%"/>
+
+### 🎟️ Event Booking
+
+Interactive Event & Ticket Booking Website
+
+<img src="https://img.shields.io/badge/HTML-00F7FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-FF00FF?style=flat-square"/>
+
+</td>
+
+<td width="33%" align="center">
+
+<img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/flowers-info.png" width="100%"/>
+
+### 🌸 Flowers Info
+
+Interactive Flower Information Website
+
+<img src="https://img.shields.io/badge/HTML-00F7FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/CSS-9D00FF?style=flat-square"/>
+
+<a href="https://vasavameet.github.io/flowers-info/">
+<img src="https://img.shields.io/badge/VIEW%20LIVE-00F7FF?style=for-the-badge"/>
+</a>
+
+</td>
+</tr>
+</table>
+
 <h1 align="center">⚡ CURRENTLY BUILDING</h1>
 
 <div align="center">

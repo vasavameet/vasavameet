@@ -67,23 +67,21 @@ A technology enthusiast and BCA student who loves exploring the digital world, b
 
 <h2>⌨️ DEVELOPER TERMINAL</h2>
 
-```text
-meet@vasava:~$ whoami
-
-> Creative Thinker
-> Web Developer
-> AI Explorer
-
-meet@vasava:~$ mission
-
-> Learn
-> Build
-> Innovate
-> Repeat
-
-meet@vasava:~$ status
-
-[ ONLINE ]
+┌──[ MEET@CYBERSPACE ]──[ ONLINE ]
+│
+├─ $ identity
+│  ├─ Name: Meetkumar Vasava
+│  ├─ Role: Web Developer
+│  ├─ Education: BCA Student
+│  └─ Focus: AI | Web | Cybersecurity
+│
+├─ $ current_mission
+│  ├─ Building creative projects
+│  ├─ Exploring Artificial Intelligence
+│  └─ Mastering new technologies
+│
+└─ $ system_status
+   └─ [ LEARNING • BUILDING • EVOLVING ]
 ```
 
 </td>

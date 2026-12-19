@@ -70,6 +70,10 @@ A technology enthusiast and BCA student passionate about exploring the digital w
 <h2>⌨️ DEVELOPER TERMINAL</h2>
 
 <pre>
+
+<h2>⌨️ DEVELOPER TERMINAL</h2>
+
+```text
 ┌──[ MEET@CYBERSPACE ]──[ ONLINE ]
 │
 ├─ $ identity
@@ -85,6 +89,8 @@ A technology enthusiast and BCA student passionate about exploring the digital w
 │
 └─ $ system_status
    └─ [ LEARNING • BUILDING • EVOLVING ]
+```
+
 </pre>
 
 </td>

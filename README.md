@@ -18,26 +18,26 @@
 <br/><br/>
 
 <a href="https://vasavameet.github.io/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-00F7FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-00F7FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
 <a href="https://github.com/vasavameet">
-  <img src="https://img.shields.io/badge/GITHUB-9D00FF?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-9D00FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/meet-vasava-407815446/">
-  <img src="https://img.shields.io/badge/LINKEDIN-FF00FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-FF00FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-
-
 <div align="center">
 
 <h1>◤ THE DEVELOPER ◢</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=650&lines=MEETKUMAR+VASAVA;WEB+DEVELOPER;AI+%26+TECH+ENTHUSIAST;CREATIVE+PROBLEM+SOLVER" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=650&lines=MEETKUMAR+VASAVA;WEB+DEVELOPER;AI+%26+TECH+ENTHUSIAST;CREATIVE+PROBLEM+SOLVER" alt="Developer Typing Animation"/>
+
+<br/>
 
 <img src="https://img.shields.io/badge/PROFILE-ONLINE-00F7FF?style=for-the-badge&logo=probot&logoColor=black&labelColor=0D1117"/>
 <img src="https://img.shields.io/badge/MODE-LEARNING-FF00FF?style=for-the-badge&labelColor=0D1117"/>
@@ -50,9 +50,9 @@
 
 <h2>⚡ IDENTITY</h2>
 
-**Meetkumar Vasava**
+<h3>MEETKUMAR VASAVA</h3>
 
-A technology enthusiast and BCA student who loves exploring the digital world, building creative projects and learning modern technologies.
+A technology enthusiast and BCA student passionate about exploring the digital world, building creative projects and learning modern technologies.
 
 <h3>◈ CURRENT STATUS</h3>
 
@@ -60,13 +60,14 @@ A technology enthusiast and BCA student who loves exploring the digital world, b
 - 💻 Web & Software Development
 - 🤖 Artificial Intelligence & Machine Learning
 - 🔐 Cybersecurity & E-Commerce
-- 🚀 Building creative digital experiences
+- 🚀 Building Creative Digital Experiences
 
 </td>
 <td width="45%" valign="top">
 
 <h2>⌨️ DEVELOPER TERMINAL</h2>
 
+<pre>
 ┌──[ MEET@CYBERSPACE ]──[ ONLINE ]
 │
 ├─ $ identity
@@ -82,7 +83,7 @@ A technology enthusiast and BCA student who loves exploring the digital world, b
 │
 └─ $ system_status
    └─ [ LEARNING • BUILDING • EVOLVING ]
-```
+</pre>
 
 </td>
 </tr>
@@ -98,42 +99,38 @@ A technology enthusiast and BCA student who loves exploring the digital world, b
 <br/><br/>
 <img src="https://img.shields.io/badge/03-NEVER%20STOP%20EVOLVING-FF00FF?style=for-the-badge&labelColor=0D1117"/>
 
-<br/>
+<br/><br/>
 
 ### `> THE FUTURE IS BUILT, NOT WAITED FOR.`
 
 </div>
 
-
-
 ---
 
 ## ⚡ TECH ARSENAL
 
-### 💻 Programming & Development
+<div align="center">
 
-<p>
+### 💻 PROGRAMMING & DEVELOPMENT
+
 <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js,react&theme=dark"/>
-</p>
 
-### 🛠️ Tools & Technologies
+### 🛠️ TOOLS & TECHNOLOGIES
 
-<p>
 <img src="https://skillicons.dev/icons?i=firebase,git,github,vscode&theme=dark"/>
-</p>
 
-### 🎨 Creative & Digital Skills
+### 🎨 CREATIVE & DIGITAL SKILLS
 
-<p>
 <img src="https://img.shields.io/badge/Digital%20Marketing-00F7FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Web%20Designing-9D00FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Editing-FF00FF?style=for-the-badge"/>
-</p>
+
+</div>
 
 ---
 
+<h1 align="center">🚀 PROJECT SHOWCASE</h1>
 
-<h2 align="center">🚀 PROJECT SHOWCASE</h2>
 <p align="center">✨ IDEAS • CODE • INNOVATION • CREATIVITY ✨</p>
 
 <table>
@@ -261,11 +258,11 @@ Explore flower galleries and individual pages with useful flower information.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vasavameet&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=00F7FF&icon_color=FF00FF&text_color=FFFFFF&border_color=9D00FF&hide_border=false"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=vasavameet&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=00F7FF&icon_color=FF00FF&text_color=FFFFFF&border_color=9D00FF&hide_border=false" alt="GitHub Statistics"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vasavameet&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF&border_color=9D00FF"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vasavameet&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF&border_color=9D00FF" alt="Top Languages"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=vasavameet&theme=tokyonight&background=0D1117&ring=00F7FF&fire=FF00FF&currStreakLabel=00F7FF&sideLabels=FFFFFF&border=9D00FF" alt="GitHub Streak"/>
 
@@ -285,12 +282,17 @@ Explore flower galleries and individual pages with useful flower information.
 
 ## 🎓 EDUCATION & COURSEWORK
 
-**Bachelor of Computer Applications (BCA)**
+<div align="center">
 
-- Year: Third Year
-- Semester: 6th Semester
+<h3>🎓 BACHELOR OF COMPUTER APPLICATIONS</h3>
 
-### 📚 Coursework
+<img src="https://img.shields.io/badge/DEGREE-BCA-00F7FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/YEAR-THIRD%20YEAR-9D00FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SEMESTER-6TH-FF00FF?style=for-the-badge"/>
+
+</div>
+
+### 📚 COURSEWORK
 
 1. Programming Skill Using Python
 2. Data Retrieval and Analysis
@@ -330,12 +332,12 @@ Explore flower galleries and individual pages with useful flower information.
 
 <br/><br/>
 
-### ⚡ SYSTEM STATUS: ALWAYS LEARNING
+<h2>⚡ SYSTEM STATUS: ALWAYS LEARNING</h2>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FF00FF&center=true&vCenter=true&width=500&lines=Think+Beyond+Limits;Create+Without+Boundaries;Keep+Learning+%7C+Keep+Building" alt="Footer Typing Animation"/>
 
-<br/>
+<br/><br/>
 
-**✨ MADE WITH PASSION BY MEET VASAVA ✨**
+<h3>✨ MADE WITH PASSION BY MEET VASAVA ✨</h3>
 
 </div>

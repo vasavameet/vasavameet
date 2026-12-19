@@ -1,5 +1,11 @@
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/cyberpunk-banner.png" width="100%" alt="Meet Vasava Cyberpunk Banner"/>
+</div>
+
+<br/>
+
+<div align="center">
 
 <h1>👋 Hi, I'm Meetkumar Vasava</h1>
 

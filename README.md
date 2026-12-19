@@ -31,14 +31,55 @@
 
 ---
 
-## 👨‍💻 ABOUT ME
 
-- 🎓 BCA Student — Third Year, 6th Semester.
-- 💻 Interested in Web Development and Software Development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🌐 Learning E-Commerce and Cyber Security.
-- 🚀 Interested in building creative and useful digital projects.
-- ⚡ Always learning, experimenting and improving my skills.
+<h2 align="center">👨‍💻 ABOUT ME — THE DEVELOPER BEHIND THE CODE</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/IDENTITY-MEET%20VASAVA-00F7FF?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-FF00FF?style=for-the-badge&labelColor=0D1117"/>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ WHO AM I?
+
+I'm **Meetkumar Vasava**, a BCA student passionate about technology, creativity and innovation.
+
+- 🎓 BCA — Third Year, 6th Semester
+- 💻 Web & Software Development
+- 🤖 Artificial Intelligence & Machine Learning
+- 🔐 Cybersecurity Explorer
+- 🌐 E-Commerce Enthusiast
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 MY MISSION
+
+- 🧠 Learn new technologies.
+- 🛠️ Build practical digital projects.
+- 💡 Turn creative ideas into reality.
+- 🌍 Explore modern web technologies.
+- 📈 Improve my development skills every day.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### 🔮 DEVELOPER MINDSET
+
+<img src="https://img.shields.io/badge/THINK-CREATIVELY-00F7FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BUILD-INTELLIGENTLY-9D00FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NEVER-STOP%20LEARNING-FF00FF?style=for-the-badge"/>
+
+</div>
+
 
 ---
 

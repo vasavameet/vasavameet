@@ -403,12 +403,53 @@ An intelligent cybersecurity platform designed to detect phishing URLs, analyze 
 
 <br/><br/>
 
-<h2>⚡ SYSTEM STATUS: ALWAYS LEARNING</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FF00FF&center=true&vCenter=true&width=500&lines=Think+Beyond+Limits;Create+Without+Boundaries;Keep+Learning+%7C+Keep+Building" alt="Footer Typing Animation"/>
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=600&lines=MEET.OS+%E2%80%94+LEARNING+COMMAND+CENTER;TRACK+SKILLS.+BUILD+PROJECTS.+GROW." alt="MEET OS"/>
+
+<br/>
+
+<table width="100%">
+<tr>
+<td align="center" bgcolor="#0B1224">
+
+<br/>
+
+# ◈  M E E T . O S  ◈
+
+### <font color="#00E5FF">NEURAL LEARNING COMMAND CENTER</font>
+
+<p>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00E5FF?style=for-the-badge&logo=statuspage&logoColor=black"/>
+<img src="https://img.shields.io/badge/MODE-INTERACTIVE-9B5CFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VERSION-2.0-FF4FC8?style=for-the-badge"/>
 
 <br/><br/>
 
-<h3>✨ MADE WITH PASSION BY MEET VASAVA ✨</h3>
+<a href="https://vasavameet.github.io/learning-dashboard.html">
+<img src="https://img.shields.io/badge/⚡_LAUNCH_MY_DASHBOARD-00E5FF?style=for-the-badge&logoColor=black" height="48"/>
+</a>
+
+<br/><br/>
+
+| 🤖 AI & ML | 🛡️ CYBERSECURITY | 💻 WEB DEVELOPMENT |
+|:---:|:---:|:---:|
+| Skill Tracking | Growth Tracking | Progress Tracking |
+
+<br/>
+
+<sub>◆ TRACK YOUR JOURNEY ◆ LEVEL UP YOUR SKILLS ◆ BUILD YOUR FUTURE ◆</sub>
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<sub>⚡ POWERED BY MEETKUMAR VASAVA · BUILT WITH HTML, CSS & JAVASCRIPT</sub>
 
 </div>

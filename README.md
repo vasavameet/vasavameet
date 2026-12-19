@@ -453,3 +453,78 @@ An intelligent cybersecurity platform designed to detect phishing URLs, analyze 
 <sub>⚡ POWERED BY MEETKUMAR VASAVA · BUILT WITH HTML, CSS & JAVASCRIPT</sub>
 
 </div>
+
+<div align="center">
+
+<div align="center">
+
+<table width="100%" bgcolor="#EAF7FF" cellpadding="18">
+<tr>
+<td align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&duration=2500&pause=900&color=0077B6&center=true&vCenter=true&width=650&lines=IDENTITY+VERIFIED;MEETKUMAR+VASAVA;THE+MIND+BEHIND+THE+CODE"/>
+
+# ◈ MEETKUMAR VASAVA ◈
+
+### BCA STUDENT · WEB DEVELOPER · AI ENTHUSIAST
+
+<img src="https://img.shields.io/badge/DEVELOPER-0077B6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SYSTEM_ONLINE-5B6EE1?style=for-the-badge"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+---
+
+### 🎓 ACADEMIC IDENTITY
+
+**BACHELOR OF COMPUTER APPLICATIONS**
+
+`THIRD YEAR` ◈ `6TH SEMESTER`
+
+---
+
+<table width="100%" bgcolor="#EAF7FF" cellpadding="15">
+<tr>
+<td align="center">
+
+### ⚡ CURRENT FOCUS
+
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-0077B6?style=flat-square"/>
+<img src="https://img.shields.io/badge/WEB_DEVELOPMENT-5B6EE1?style=flat-square"/>
+<img src="https://img.shields.io/badge/CYBERSECURITY-8A5CF6?style=flat-square"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+---
+
+### 🌐 CONNECT WITH MY DIGITAL WORLD
+
+<a href="https://github.com/vasavameet">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://vasavameet.github.io/">
+<img src="https://img.shields.io/badge/PORTFOLIO-0077B6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<a href="https://vasavameet.github.io/learning-dashboard.html">
+<img src="https://img.shields.io/badge/MEET.OS-5B6EE1?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+---
+
+### THINK ◈ CREATE ◈ INNOVATE ◈ EVOLVE
+
+<sub>IDENTITY CODE: MV-DEV-2026 · POWERED BY CURIOSITY</sub>
+
+</div>

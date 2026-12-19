@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/cyberpunk-banner.png" width="100%" alt="Meet Vasava Cyberpunk Banner"/>
+ <img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/Neon%20Cyberpunk%20Developer%20Workspace.png" width="100%" alt="Meet Vasava Cyberpunk Banner"/>
 </div>
 
 <br/>

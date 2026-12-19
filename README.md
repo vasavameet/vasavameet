@@ -65,6 +65,9 @@ A technology enthusiast and BCA student passionate about exploring the digital w
 </td>
 <td width="45%" valign="top">
 
+
+<td width="45%" valign="top">
+
 <h2>⌨️ DEVELOPER TERMINAL</h2>
 
 <pre>
@@ -84,6 +87,8 @@ A technology enthusiast and BCA student passionate about exploring the digital w
 └─ $ system_status
    └─ [ LEARNING • BUILDING • EVOLVING ]
 </pre>
+
+</td>
 
 </td>
 </tr>

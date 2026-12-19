@@ -280,6 +280,16 @@ An intelligent cybersecurity platform designed to detect phishing URLs, analyze 
 
 ---
 
+---
+
+<h2 align="center">🏆 DEVELOPER ACHIEVEMENTS</h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/Neon Gold Developer Achievements Banner.png" width="100%" alt="Developer Achievements"/>
+
+</div>
+
 ## 🐍 CONTRIBUTION SNAKE
 
 <div align="center">

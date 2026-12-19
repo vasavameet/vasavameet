@@ -505,19 +505,39 @@ An intelligent cybersecurity platform designed to detect phishing URLs, analyze 
 
 ---
 
-### 🌐 CONNECT WITH MY DIGITAL WORLD
+
+<h2 align="center">🌐 CONNECT WITH ME</h2>
+
+<div align="center">
 
 <a href="https://github.com/vasavameet">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://cdn.simpleicons.org/github/181717" width="38" alt="GitHub"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<a href="https://www.linkedin.com/in/meet-vasava-407815446/">
+<img src="https://img.icons8.com/color/96/linkedin.png" width="38" alt="LinkedIn"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<a href="https://www.instagram.com/mi22uuu/">
+<img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" alt="Personal Instagram"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<a href="https://www.instagram.com/mi22ugamer/">
+<img src="https://cdn.simpleicons.org/instagram/8A5CF6" width="38" alt="Gaming Instagram"/>
 </a>
 
-<a href="https://vasavameet.github.io/">
-<img src="https://img.shields.io/badge/PORTFOLIO-0077B6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+<br/><br/>
 
-<a href="https://vasavameet.github.io/learning-dashboard.html">
-<img src="https://img.shields.io/badge/MEET.OS-5B6EE1?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━-00A6D6?style=flat-square" width="65%" height="5" alt="Blue divider"/>
+
+<br/>
+
+<sub>CONNECT · CREATE · COLLABORATE</sub>
+
+</div>
 
 <br/><br/>
 

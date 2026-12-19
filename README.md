@@ -44,6 +44,7 @@
 
 </div>
 
+
 <table>
 <tr>
 <td width="55%" valign="top">
@@ -63,8 +64,6 @@ A technology enthusiast and BCA student passionate about exploring the digital w
 - 🚀 Building Creative Digital Experiences
 
 </td>
-<td width="45%" valign="top">
-
 
 <td width="45%" valign="top">
 
@@ -89,10 +88,10 @@ A technology enthusiast and BCA student passionate about exploring the digital w
 </pre>
 
 </td>
-
-</td>
 </tr>
 </table>
+
+
 
 <div align="center">
 

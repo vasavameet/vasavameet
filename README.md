@@ -66,29 +66,128 @@
 
 ---
 
-## 🚀 PROJECT SHOWCASE
 
-### 01. 🧪 AI Innovation Lab Dashboard
-An AI and Data Analytics dashboard focused on dataset analysis, machine learning and data-driven insights.
+<h2 align="center">🚀 PROJECT SHOWCASE</h2>
+<p align="center">✨ IDEAS • CODE • INNOVATION • CREATIVITY ✨</p>
 
-### 02. 🚀 LaunchPilot
-An AI-powered startup builder concept designed to help turn startup ideas into structured plans.
+<table>
+<tr>
+<td width="33%" valign="top">
 
-### 03. 🎙️ Mika Voice Assistant
+<img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/ai-innovation-lab.png" width="100%" alt="AI Innovation Lab"/>
+
+<h3 align="center">01. 🧪 AI Innovation Lab</h3>
+
+<p align="center">AI & Data Analytics Dashboard</p>
+
+An interactive dashboard for dataset analysis, machine learning and data visualization.
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-00F7FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Streamlit-9D00FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/ML-FF00FF?style=flat-square"/>
+</p>
+
+</td>
+<td width="33%" valign="top">
+
+<img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/launchpilot.png" width="100%" alt="LaunchPilot"/>
+
+<h3 align="center">02. 🚀 LaunchPilot</h3>
+
+<p align="center">AI Startup Builder</p>
+
+An AI-powered startup builder concept designed to transform startup ideas into structured plans.
+
+<p align="center">
+<img src="https://img.shields.io/badge/AI-00F7FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-9D00FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Streamlit-FF00FF?style=flat-square"/>
+</p>
+
+</td>
+<td width="33%" valign="top">
+
+<img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/mika-voice-assistant.png" width="100%" alt="Mika Voice Assistant"/>
+
+<h3 align="center">03. 🎙️ Mika Voice Assistant</h3>
+
+<p align="center">AI Voice Assistant</p>
+
 An AI voice assistant project exploring voice-based interaction and intelligent assistance.
 
-### 04. 🎟️ Event Booking
-An interactive event booking website concept with event selection, ticket booking and payment features.
+<p align="center">
+<img src="https://img.shields.io/badge/Python-00F7FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI-9D00FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Voice-FF00FF?style=flat-square"/>
+</p>
 
-### 05. 🎨 Pixel Studios
+</td>
+</tr>
+
+<tr>
+<td width="33%" valign="top">
+
+<img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/event-booking.png" width="100%" alt="Event Booking"/>
+
+<h3 align="center">04. 🎟️ Event Booking</h3>
+
+<p align="center">Event & Ticket Booking</p>
+
+An interactive event booking website with event selection, ticket booking and payment features.
+
+<p align="center">
+<img src="https://img.shields.io/badge/HTML5-00F7FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/CSS3-9D00FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-FF00FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Firebase-00F7FF?style=flat-square"/>
+</p>
+
+</td>
+<td width="33%" valign="top">
+
+<img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/pixel-studios.png" width="100%" alt="Pixel Studios"/>
+
+<h3 align="center">05. 🎨 Pixel Studios</h3>
+
+<p align="center">Creative Web Design</p>
+
 A creative web design project focused on modern visual presentation and digital experiences.
 
-### 06. 🌸 Flowers Info
-An interactive flower information website with flower galleries and individual flower information pages.
+<p align="center">
+<img src="https://img.shields.io/badge/HTML5-00F7FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/CSS3-9D00FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-FF00FF?style=flat-square"/>
+</p>
 
+</td>
+<td width="33%" valign="top">
+
+<img src="https://raw.githubusercontent.com/vasavameet/vasavameet/main/flowers-info.png" width="100%" alt="Flowers Info"/>
+
+<h3 align="center">06. 🌸 Flowers Info</h3>
+
+<p align="center">Interactive Flower Information Website</p>
+
+Explore flower galleries and individual pages with useful flower information.
+
+<p align="center">
+<img src="https://img.shields.io/badge/HTML5-00F7FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/CSS3-9D00FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-FF00FF?style=flat-square"/>
+</p>
+
+<p align="center">
 <a href="https://vasavameet.github.io/flowers-info/">
-  <img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-00F7FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-00F7FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<p align="center">⚡ <b>BUILD • LEARN • CREATE • GROW</b> ⚡</p>
 
 ---
 

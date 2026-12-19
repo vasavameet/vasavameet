@@ -63,27 +63,54 @@ A technology enthusiast and BCA student passionate about exploring the digital w
 - 🚀 Building Creative Digital Experiences
 
 </td>
+
 <td width="45%" valign="top">
 
 <h2>⌨️ DEVELOPER TERMINAL</h2>
 
-<pre>
-┌──[ MEET@CYBERSPACE ]──[ ONLINE ]
-│
-├─ $ identity
-│  ├─ Name: Meetkumar Vasava
-│  ├─ Role: Web Developer
-│  ├─ Education: BCA Student
-│  └─ Focus: AI | Web | Cybersecurity
-│
-├─ $ current_mission
-│  ├─ Building creative projects
-│  ├─ Exploring Artificial Intelligence
-│  └─ Mastering new technologies
-│
-└─ $ system_status
-   └─ [ LEARNING • BUILDING • EVOLVING ]
-</pre>
+<table>
+<tr>
+<td>
+
+<strong>🟢 MEET@CYBERSPACE — ONLINE</strong>
+
+</td>
+</tr>
+<tr>
+<td>
+
+<strong>➜ IDENTITY</strong>
+
+<br/>Name: Meetkumar Vasava
+<br/>Role: Web Developer
+<br/>Education: BCA Student
+<br/>Focus: AI | Web | Cybersecurity
+
+</td>
+</tr>
+<tr>
+<td>
+
+<strong>➜ CURRENT MISSION</strong>
+
+<br/>Building creative projects
+<br/>Exploring Artificial Intelligence
+<br/>Mastering new technologies
+
+</td>
+</tr>
+<tr>
+<td>
+
+<strong>➜ SYSTEM STATUS</strong>
+
+<br/>🟢 LEARNING
+<br/>🟢 BUILDING
+<br/>🟢 EVOLVING
+
+</td>
+</tr>
+</table>
 
 </td>
 </tr>
